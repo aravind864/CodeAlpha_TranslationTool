@@ -1,0 +1,8 @@
+[en->es] "Hello"  =>  "hola"  (backend: offline_fallback)
+[en->fr] "Hello"  =>  "bonjour"  (backend: offline_fallback)
+[en->hi] "Hello"  =>  "नमस्ते"  (backend: offline_fallback)
+[en->fr] "Thank you"  =>  "merci"  (backend: offline_fallback)
+[en->es] "Good morning"  =>  "buenos días"  (backend: offline_fallback)
+[en->hi] "Goodbye"  =>  "अलविदा"  (backend: offline_fallback)
+
+NOTE: 'offline_fallback' / 'unavailable' backends mean this run had no internet access (e.g. a restricted sandbox). On a normal machine with internet, the backend will be 'google_translate' and ANY text/language pair will work, not just the phrases shown here.
